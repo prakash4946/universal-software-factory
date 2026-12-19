@@ -30,6 +30,7 @@ python3 -m usf verify ./my-rag-app       # run every quality gate
 |---|---|
 | 🧭 **Planner** | Spec → architecture plan with explicit acceptance criteria |
 | 🤖 **Agent roles** | Planner · Architect · Builder · Reviewer · Verifier, each with a contract |
+| 🧠 **Coding agent** | Context assembly · allow-listed tools · self-repair from verifier feedback · multi-role critique |
 | 🧰 **Templates** | `python-api` · `rag-app` · `ml-service` · `agent-app` production scaffolds |
 | 🛡️ **Guardrails** | Secret scanning, PII / prompt-injection pattern checks |
 | 📏 **Evals** | Scored eval cases with pass thresholds, regression-friendly JSON |
