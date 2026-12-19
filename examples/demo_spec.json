@@ -1,0 +1,1 @@
+{"acceptance":["compiles","tests pass","no secrets","eval score >= 0.8"],"description":"Support-document RAG with cited answers and unknown handling.","features":["Chunking + retrieval","Cited answers","Guardrail gates"],"name":"support-rag","template":"rag-app"}

@@ -1,0 +1,1 @@
+[{"expected":"gates","input":"What does the factory verify?","output":"The factory verifies software with gates."},{"expected":"no","input":"Are secrets allowed in generated code?","output":"No — the secrets gate blocks them."},{"expected":"stage","input":"What is traced?","output":"Every stage emits a structured trace event."}]
