@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "universal-software-factory"
+version = "0.1.0"
+description = "An advanced agent harness that turns a spec into verified software"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "prakash4946" }]
+dependencies = []
+
+[project.scripts]
+usf = "usf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
