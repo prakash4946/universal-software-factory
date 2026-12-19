@@ -1,0 +1,38 @@
+{
+  "demo": "demo-rag-app (rag-app template)",
+  "files_generated": 6,
+  "verification": {
+    "path": "/tmp/tmp4_cb3equ/demo-rag-app",
+    "passed": true,
+    "eval_score": 1.0,
+    "gates": [
+      {
+        "name": "structure",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "compile",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "secrets",
+        "passed": true,
+        "detail": "clean"
+      },
+      {
+        "name": "guardrails",
+        "passed": true,
+        "detail": "clean"
+      },
+      {
+        "name": "evals",
+        "passed": true,
+        "detail": "score 1.0 vs threshold 0.8"
+      }
+    ]
+  },
+  "trace_events": 10,
+  "tests_in_repo": 9
+}
